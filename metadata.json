@@ -1,0 +1,8 @@
+{
+  "name": "Noor Atelier — Slow-Fashion Women's Boutique",
+  "description": "Handcrafted Indian slow-fashion boutique in a blush nude and muted cocoa palette with classic editorial calligraphy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
